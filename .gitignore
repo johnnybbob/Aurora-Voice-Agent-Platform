@@ -1,0 +1,14 @@
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+
+# 编辑器/IDE 配置
+.vscode/
+*.iml
+
+# Node.js/Build Artifacts (以防未来引入)
+/node_modules
+/dist
+/build
+npm-debug.log
+yarn-error.log
